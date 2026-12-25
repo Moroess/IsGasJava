@@ -2,70 +2,42 @@
 
 <?import javafx.geometry.Insets?>
 <?import javafx.scene.control.*?>
-<?import javafx.scene.image.Image?>
-<?import javafx.scene.image.ImageView?>
 <?import javafx.scene.layout.*?>
-<?import javafx.scene.text.Font?>
 
-<VBox prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.isgas.ui.LoginController">
+<StackPane xmlns="http://javafx.com/javafx/17.0.2-ea"
+           xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="com.example.isgas.ui.LoginController"
+           styleClass="login-root"
+           stylesheets="@../css/styles.css"
+           prefWidth="480" prefHeight="420">
 
-    <!-- Шапка с логотипом (синий фон) -->
-    <VBox alignment="CENTER" style="-fx-background-color: #5b9bd5;">
+    <!-- Центральная карточка -->
+    <VBox alignment="CENTER" spacing="16.0" styleClass="login-card" maxWidth="360" maxHeight="320">
         <padding>
-            <Insets bottom="10.0" top="10.0" />
-        </padding>
-        <ImageView fitHeight="60.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
-            <image>
-                <Image url="@/ic_launcher.jpg" />
-            </image>
-        </ImageView>
-        <Label text="Информационная система объектов газового хозяйства" textFill="WHITE">
-            <font>
-                <Font size="14.0" />
-            </font>
-        </Label>
-    </VBox>
-
-    <!-- Основная форма -->
-    <VBox spacing="10.0" alignment="TOP_CENTER" VBox.vgrow="ALWAYS">
-        <padding>
-            <Insets left="50.0" right="50.0" top="30.0" />
+            <Insets top="30.0" right="30.0" bottom="30.0" left="30.0"/>
         </padding>
 
-        <Label text="Вход в систему" style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #555555;" />
+        <!-- Логотип и заголовок -->
+        <Label text="🔥" styleClass="login-logo"/>
+        <Label text="ИС &quot;Газ&quot;" styleClass="login-title"/>
+        <Label text="Вход в систему" styleClass="login-subtitle"/>
 
-        <GridPane hgap="10.0" vgap="15.0">
-            <columnConstraints>
-                <ColumnConstraints minWidth="100.0" prefWidth="120.0" />
-                <ColumnConstraints hgrow="ALWAYS" />
-            </columnConstraints>
+        <!-- Поля -->
+        <VBox spacing="6.0" alignment="TOP_LEFT" maxWidth="Infinity">
+            <Label text="Учётное имя" styleClass="field-label"/>
+            <TextField fx:id="usernameField" promptText="Введите логин" styleClass="login-field"/>
 
-            <Label text="Учётное имя" GridPane.columnIndex="0" GridPane.rowIndex="0" />
-            <TextField fx:id="usernameField" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+            <Label text="Пароль" styleClass="field-label"/>
+            <PasswordField fx:id="passwordField" promptText="Введите пароль" styleClass="login-field"/>
+        </VBox>
 
-            <Label text="Пароль" GridPane.columnIndex="0" GridPane.rowIndex="1" />
-            <PasswordField fx:id="passwordField" GridPane.columnIndex="1" GridPane.rowIndex="1" />
-
-            <CheckBox text="Роль &quot;Администратор ИС Газ&quot;" GridPane.columnIndex="1" GridPane.rowIndex="2" selected="true" />
-        </GridPane>
-
-        <Label fx:id="errorLabel" textFill="RED" />
+        <!-- Ошибка -->
+        <Label fx:id="errorLabel" styleClass="error-label" wrapText="true"/>
 
         <!-- Кнопки -->
-        <HBox alignment="CENTER" spacing="20.0">
-            <padding>
-                <Insets top="20.0" />
-            </padding>
-            <Button text="ОК" onAction="#handleLogin" prefWidth="100.0" defaultButton="true" />
-            <Button text="Отмена" prefWidth="100.0" cancelButton="true" onAction="#handleCancel" />
+        <HBox spacing="10.0" alignment="CENTER">
+            <Button text="Войти" onAction="#handleLogin" styleClass="btn-primary" defaultButton="true"/>
+            <Button text="Отмена" onAction="#handleCancel" styleClass="btn-secondary" cancelButton="true"/>
         </HBox>
     </VBox>
-
-    <!-- Нижний колонтитул -->
-    <HBox alignment="CENTER" style="-fx-border-color: #cccccc; -fx-border-width: 1 0 0 0;">
-        <padding>
-            <Insets top="10.0" bottom="10.0" />
-        </padding>
-        <Label text="Для входа в режим пробной эксплуатации нажмите клавишу F4." />
-    </HBox>
-</VBox>
+</StackPane>
