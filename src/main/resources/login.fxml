@@ -16,7 +16,7 @@
         </padding>
         <ImageView fitHeight="60.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
             <image>
-                <Image url="@../ic_launcher.jpg" />
+                <Image url="@/ic_launcher.jpg" />
             </image>
         </ImageView>
         <Label text="Информационная система объектов газового хозяйства" textFill="WHITE">
