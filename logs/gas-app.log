@@ -1,0 +1,47 @@
+2026-12-23 13:36:22.757 [JavaFX Application Thread] INFO  com.example.isgas.db.DataSourceProvider - Initializing HikariCP pool for jdbc:oracle:thin:@192.168.10.23:1521:isgastest
+2026-12-23 13:36:22.775 [JavaFX Application Thread] INFO  com.zaxxer.hikari.HikariDataSource - GasAppPool - Starting...
+2026-12-23 13:36:23.410 [JavaFX Application Thread] INFO  com.zaxxer.hikari.pool.HikariPool - GasAppPool - Added connection oracle.jdbc.driver.T4CConnection@cf6e0d3
+2026-12-23 13:36:23.411 [JavaFX Application Thread] INFO  com.zaxxer.hikari.HikariDataSource - GasAppPool - Start completed.
+2026-12-23 13:36:23.623 [JavaFX Application Thread] WARN  com.example.isgas.ui.LoginController - Неудачная попытка входа. Логин: PLATORND
+2026-12-23 13:36:34.922 [JavaFX Application Thread] INFO  com.example.isgas.ui.LoginController - Успешный вход пользователя: PLATONRD (ROLE_ID=130)
+2026-12-23 13:36:35.268 [JavaFX Application Thread] INFO  com.example.isgas.ui.MainController - Health-check: УСПЕШНО
+2026-12-23 13:41:48.012 [JavaFX Application Thread] INFO  com.example.isgas.ui.ConsumerListController - Загружено 1000 потребителей
+2026-12-23 13:44:10.109 [JavaFX Application Thread] INFO  com.example.isgas.db.DataSourceProvider - Initializing HikariCP pool for jdbc:oracle:thin:@192.168.10.23:1521:isgastest
+2026-12-23 13:44:10.116 [JavaFX Application Thread] INFO  com.zaxxer.hikari.HikariDataSource - GasAppPool - Starting...
+2026-12-23 13:44:10.512 [JavaFX Application Thread] INFO  com.zaxxer.hikari.pool.HikariPool - GasAppPool - Added connection oracle.jdbc.driver.T4CConnection@7bd2f5b6
+2026-12-23 13:44:10.513 [JavaFX Application Thread] INFO  com.zaxxer.hikari.HikariDataSource - GasAppPool - Start completed.
+2026-12-23 13:44:10.621 [JavaFX Application Thread] INFO  com.example.isgas.ui.LoginController - Успешный вход пользователя: PLATONRD (ROLE_ID=130)
+2026-12-23 13:44:10.748 [JavaFX Application Thread] INFO  com.example.isgas.ui.MainController - Health-check: УСПЕШНО
+2026-12-23 13:44:49.541 [JavaFX Application Thread] INFO  com.example.isgas.ui.ResidListController - Загружено 1000 резидентов
+2026-12-23 13:45:13.398 [JavaFX Application Thread] INFO  com.example.isgas.ui.ConsumerListController - Загружено 1000 потребителей
+2026-12-23 13:45:14.620 [JavaFX Application Thread] INFO  com.example.isgas.ui.ConsumerListController - Открыта карточка потребителя ID=509
+2026-12-23 13:45:15.296 [JavaFX Application Thread] INFO  com.example.isgas.ui.ConsumerController - Загружено 23 договоров для потребителя 509
+2026-12-23 13:45:18.928 [JavaFX Application Thread] INFO  com.deepoove.poi.resolver.TemplateResolver - Resolve the document start...
+2026-12-23 13:45:18.975 [JavaFX Application Thread] INFO  com.deepoove.poi.resolver.TemplateResolver - Resolve the document end, resolve and create 12 MetaTemplates.
+2026-12-23 13:45:18.975 [JavaFX Application Thread] INFO  com.deepoove.poi.render.DefaultRender - Render template start...
+2026-12-23 13:45:18.977 [JavaFX Application Thread] INFO  com.deepoove.poi.render.processor.LogProcessor - {{contractNum}}
+2026-12-23 13:45:18.977 [JavaFX Application Thread] INFO  com.deepoove.poi.render.processor.LogProcessor - {{consumerName}}
+2026-12-23 13:45:18.977 [JavaFX Application Thread] INFO  com.deepoove.poi.render.processor.LogProcessor - {{consumerInn}}
+2026-12-23 13:45:18.977 [JavaFX Application Thread] INFO  com.deepoove.poi.render.processor.LogProcessor - {{consumerAddress}}
+2026-12-23 13:45:18.977 [JavaFX Application Thread] INFO  com.deepoove.poi.render.processor.LogProcessor - {{contractType}}
+2026-12-23 13:45:18.977 [JavaFX Application Thread] INFO  com.deepoove.poi.render.processor.LogProcessor - {{startDate}}
+2026-12-23 13:45:18.977 [JavaFX Application Thread] INFO  com.deepoove.poi.render.processor.LogProcessor - {{endDate}}
+2026-12-23 13:45:18.977 [JavaFX Application Thread] INFO  com.deepoove.poi.render.processor.LogProcessor - {{signupDate}}
+2026-12-23 13:45:18.977 [JavaFX Application Thread] INFO  com.deepoove.poi.render.processor.LogProcessor - {{consumerAddress}}
+2026-12-23 13:45:18.977 [JavaFX Application Thread] INFO  com.deepoove.poi.render.processor.LogProcessor - {{consumerName}}
+2026-12-23 13:45:18.977 [JavaFX Application Thread] INFO  com.deepoove.poi.render.processor.LogProcessor - {{consumerInn}}
+2026-12-23 13:45:18.977 [JavaFX Application Thread] INFO  com.deepoove.poi.render.processor.LogProcessor - {{consumerAddress}}
+2026-12-23 13:45:18.979 [JavaFX Application Thread] INFO  com.deepoove.poi.render.processor.DelegatePolicy - Start render Template {{contractNum}}, Sign:, policy:TextRenderPolicy
+2026-12-23 13:45:18.981 [JavaFX Application Thread] INFO  com.deepoove.poi.render.processor.DelegatePolicy - Start render Template {{consumerName}}, Sign:, policy:TextRenderPolicy
+2026-12-23 13:45:18.981 [JavaFX Application Thread] INFO  com.deepoove.poi.render.processor.DelegatePolicy - Start render Template {{consumerInn}}, Sign:, policy:TextRenderPolicy
+2026-12-23 13:45:18.981 [JavaFX Application Thread] INFO  com.deepoove.poi.render.processor.DelegatePolicy - Start render Template {{consumerAddress}}, Sign:, policy:TextRenderPolicy
+2026-12-23 13:45:18.981 [JavaFX Application Thread] INFO  com.deepoove.poi.render.processor.DelegatePolicy - Start render Template {{contractType}}, Sign:, policy:TextRenderPolicy
+2026-12-23 13:45:18.981 [JavaFX Application Thread] INFO  com.deepoove.poi.render.processor.DelegatePolicy - Start render Template {{startDate}}, Sign:, policy:TextRenderPolicy
+2026-12-23 13:45:18.981 [JavaFX Application Thread] INFO  com.deepoove.poi.render.processor.DelegatePolicy - Start render Template {{endDate}}, Sign:, policy:TextRenderPolicy
+2026-12-23 13:45:18.981 [JavaFX Application Thread] INFO  com.deepoove.poi.render.processor.DelegatePolicy - Start render Template {{signupDate}}, Sign:, policy:TextRenderPolicy
+2026-12-23 13:45:18.981 [JavaFX Application Thread] INFO  com.deepoove.poi.render.processor.DelegatePolicy - Start render Template {{consumerAddress}}, Sign:, policy:TextRenderPolicy
+2026-12-23 13:45:18.982 [JavaFX Application Thread] INFO  com.deepoove.poi.render.processor.DelegatePolicy - Start render Template {{consumerName}}, Sign:, policy:TextRenderPolicy
+2026-12-23 13:45:18.982 [JavaFX Application Thread] INFO  com.deepoove.poi.render.processor.DelegatePolicy - Start render Template {{consumerInn}}, Sign:, policy:TextRenderPolicy
+2026-12-23 13:45:18.982 [JavaFX Application Thread] INFO  com.deepoove.poi.render.processor.DelegatePolicy - Start render Template {{consumerAddress}}, Sign:, policy:TextRenderPolicy
+2026-12-23 13:45:18.982 [JavaFX Application Thread] INFO  com.deepoove.poi.render.DefaultRender - Successfully Render template in 6 millis
+2026-12-23 13:45:19.401 [JavaFX Application Thread] INFO  com.example.isgas.ui.ConsumerController - Сформирован договор для печати: № 5191/005

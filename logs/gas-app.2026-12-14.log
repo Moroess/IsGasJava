@@ -1,0 +1,76 @@
+2026-12-14 14:05:01.002 [JavaFX Application Thread] INFO  com.example.isgas.db.DataSourceProvider - Initializing HikariCP pool for jdbc:oracle:thin:@192.168.10.23:1521:isgastest
+2026-12-14 14:05:01.008 [JavaFX Application Thread] INFO  com.zaxxer.hikari.HikariDataSource - GasAppPool - Starting...
+2026-12-14 14:05:01.382 [JavaFX Application Thread] INFO  com.zaxxer.hikari.pool.HikariPool - GasAppPool - Added connection oracle.jdbc.driver.T4CConnection@5167e998
+2026-12-14 14:05:01.383 [JavaFX Application Thread] INFO  com.zaxxer.hikari.HikariDataSource - GasAppPool - Start completed.
+2026-12-14 14:05:01.484 [JavaFX Application Thread] INFO  com.example.isgas.ui.LoginController - Успешный вход пользователя: PLATONRD
+2026-12-14 14:05:01.485 [JavaFX Application Thread] WARN  com.example.isgas.ui.LoginController - Неудачная попытка входа. Введен логин: PLATONRD
+2026-12-14 14:05:01.598 [JavaFX Application Thread] INFO  com.example.isgas.ui.MainController - Health-check: УСПЕШНО
+2026-12-14 14:15:28.430 [JavaFX Application Thread] INFO  com.example.isgas.db.DataSourceProvider - Initializing HikariCP pool for jdbc:oracle:thin:@192.168.10.23:1521:isgastest
+2026-12-14 14:15:28.436 [JavaFX Application Thread] INFO  com.zaxxer.hikari.HikariDataSource - GasAppPool - Starting...
+2026-12-14 14:15:28.813 [JavaFX Application Thread] INFO  com.zaxxer.hikari.pool.HikariPool - GasAppPool - Added connection oracle.jdbc.driver.T4CConnection@5167e998
+2026-12-14 14:15:28.814 [JavaFX Application Thread] INFO  com.zaxxer.hikari.HikariDataSource - GasAppPool - Start completed.
+2026-12-14 14:15:28.915 [JavaFX Application Thread] INFO  com.example.isgas.ui.LoginController - Успешный вход пользователя: PLATONRD
+2026-12-14 14:15:29.026 [JavaFX Application Thread] INFO  com.example.isgas.ui.MainController - Health-check: УСПЕШНО
+2026-12-14 15:06:04.186 [JavaFX Application Thread] INFO  com.example.isgas.db.DataSourceProvider - Initializing HikariCP pool for jdbc:oracle:thin:@192.168.10.23:1521:isgastest
+2026-12-14 15:06:04.192 [JavaFX Application Thread] INFO  com.zaxxer.hikari.HikariDataSource - GasAppPool - Starting...
+2026-12-14 15:06:04.568 [JavaFX Application Thread] INFO  com.zaxxer.hikari.pool.HikariPool - GasAppPool - Added connection oracle.jdbc.driver.T4CConnection@73401d22
+2026-12-14 15:06:04.569 [JavaFX Application Thread] INFO  com.zaxxer.hikari.HikariDataSource - GasAppPool - Start completed.
+2026-12-14 15:06:04.669 [JavaFX Application Thread] INFO  com.example.isgas.ui.LoginController - Успешный вход пользователя: PLATONRD
+2026-12-14 15:06:04.793 [JavaFX Application Thread] INFO  com.example.isgas.ui.MainController - Health-check: УСПЕШНО
+2026-12-14 15:06:06.347 [JavaFX Application Thread] INFO  com.example.isgas.ui.ConsumerListController - Загружено 1000 потребителей
+2026-12-14 15:06:14.679 [JavaFX Application Thread] INFO  com.example.isgas.ui.ConsumerListController - Загружено 1000 потребителей
+2026-12-14 15:06:22.768 [JavaFX Application Thread] INFO  com.example.isgas.ui.ConsumerListController - Загружено 1000 потребителей
+2026-12-14 15:06:25.184 [JavaFX Application Thread] INFO  com.example.isgas.ui.MultiflatsListController - Загружено 1000 МКД
+2026-12-14 15:07:05.002 [JavaFX Application Thread] INFO  com.example.isgas.db.DataSourceProvider - Initializing HikariCP pool for jdbc:oracle:thin:@192.168.10.23:1521:isgastest
+2026-12-14 15:07:05.009 [JavaFX Application Thread] INFO  com.zaxxer.hikari.HikariDataSource - GasAppPool - Starting...
+2026-12-14 15:07:05.378 [JavaFX Application Thread] INFO  com.zaxxer.hikari.pool.HikariPool - GasAppPool - Added connection oracle.jdbc.driver.T4CConnection@412bfdaa
+2026-12-14 15:07:05.379 [JavaFX Application Thread] INFO  com.zaxxer.hikari.HikariDataSource - GasAppPool - Start completed.
+2026-12-14 15:07:05.480 [JavaFX Application Thread] INFO  com.example.isgas.ui.LoginController - Успешный вход пользователя: PLATONRD
+2026-12-14 15:07:05.606 [JavaFX Application Thread] INFO  com.example.isgas.ui.MainController - Health-check: УСПЕШНО
+2026-12-14 15:07:06.136 [JavaFX Application Thread] INFO  com.example.isgas.ui.ConsumerListController - Загружено 1000 потребителей
+2026-12-14 15:08:30.883 [JavaFX Application Thread] INFO  com.example.isgas.db.DataSourceProvider - Initializing HikariCP pool for jdbc:oracle:thin:@192.168.10.23:1521:isgastest
+2026-12-14 15:08:30.888 [JavaFX Application Thread] INFO  com.zaxxer.hikari.HikariDataSource - GasAppPool - Starting...
+2026-12-14 15:08:31.243 [JavaFX Application Thread] INFO  com.zaxxer.hikari.pool.HikariPool - GasAppPool - Added connection oracle.jdbc.driver.T4CConnection@7b8ff62d
+2026-12-14 15:08:31.244 [JavaFX Application Thread] INFO  com.zaxxer.hikari.HikariDataSource - GasAppPool - Start completed.
+2026-12-14 15:08:31.341 [JavaFX Application Thread] INFO  com.example.isgas.ui.LoginController - Успешный вход пользователя: PLATONRD
+2026-12-14 15:08:31.450 [JavaFX Application Thread] INFO  com.example.isgas.ui.MainController - Health-check: УСПЕШНО
+2026-12-14 15:08:32.305 [JavaFX Application Thread] INFO  com.example.isgas.ui.MultiflatsListController - Загружено 1000 МКД
+2026-12-14 15:09:08.411 [JavaFX Application Thread] INFO  com.example.isgas.db.DataSourceProvider - Initializing HikariCP pool for jdbc:oracle:thin:@192.168.10.23:1521:isgastest
+2026-12-14 15:09:08.417 [JavaFX Application Thread] INFO  com.zaxxer.hikari.HikariDataSource - GasAppPool - Starting...
+2026-12-14 15:09:08.791 [JavaFX Application Thread] INFO  com.zaxxer.hikari.pool.HikariPool - GasAppPool - Added connection oracle.jdbc.driver.T4CConnection@68fcba76
+2026-12-14 15:09:08.793 [JavaFX Application Thread] INFO  com.zaxxer.hikari.HikariDataSource - GasAppPool - Start completed.
+2026-12-14 15:09:08.905 [JavaFX Application Thread] INFO  com.example.isgas.ui.LoginController - Успешный вход пользователя: PLATONRD
+2026-12-14 15:09:09.051 [JavaFX Application Thread] INFO  com.example.isgas.ui.MainController - Health-check: УСПЕШНО
+2026-12-14 15:09:09.764 [JavaFX Application Thread] INFO  com.example.isgas.ui.ConsumerListController - Загружено 1000 потребителей
+2026-12-14 15:09:39.715 [JavaFX Application Thread] INFO  com.example.isgas.db.DataSourceProvider - Initializing HikariCP pool for jdbc:oracle:thin:@192.168.10.23:1521:isgastest
+2026-12-14 15:09:39.721 [JavaFX Application Thread] INFO  com.zaxxer.hikari.HikariDataSource - GasAppPool - Starting...
+2026-12-14 15:09:43.150 [JavaFX Application Thread] INFO  com.zaxxer.hikari.pool.HikariPool - GasAppPool - Added connection oracle.jdbc.driver.T4CConnection@412bfdaa
+2026-12-14 15:09:43.151 [JavaFX Application Thread] INFO  com.zaxxer.hikari.HikariDataSource - GasAppPool - Start completed.
+2026-12-14 15:09:43.252 [JavaFX Application Thread] INFO  com.example.isgas.ui.LoginController - Успешный вход пользователя: PLATONRD
+2026-12-14 15:09:43.368 [JavaFX Application Thread] INFO  com.example.isgas.ui.MainController - Health-check: УСПЕШНО
+2026-12-14 15:09:44.197 [JavaFX Application Thread] INFO  com.example.isgas.ui.ConsumerListController - Загружено 1000 потребителей
+2026-12-14 15:36:48.517 [JavaFX Application Thread] INFO  com.example.isgas.db.DataSourceProvider - Initializing HikariCP pool for jdbc:oracle:thin:@192.168.10.23:1521:isgastest
+2026-12-14 15:36:48.524 [JavaFX Application Thread] INFO  com.zaxxer.hikari.HikariDataSource - GasAppPool - Starting...
+2026-12-14 15:36:50.645 [JavaFX Application Thread] INFO  com.zaxxer.hikari.pool.HikariPool - GasAppPool - Added connection oracle.jdbc.driver.T4CConnection@391271ee
+2026-12-14 15:36:50.646 [JavaFX Application Thread] INFO  com.zaxxer.hikari.HikariDataSource - GasAppPool - Start completed.
+2026-12-14 15:36:50.761 [JavaFX Application Thread] INFO  com.example.isgas.ui.LoginController - Успешный вход пользователя: PLATONRD
+2026-12-14 15:36:50.874 [JavaFX Application Thread] INFO  com.example.isgas.ui.MainController - Health-check: УСПЕШНО
+2026-12-14 15:39:43.794 [JavaFX Application Thread] INFO  com.example.isgas.ui.ConsumerListController - Загружено 1000 потребителей
+2026-12-14 16:47:26.757 [JavaFX Application Thread] INFO  com.example.isgas.db.DataSourceProvider - Initializing HikariCP pool for jdbc:oracle:thin:@192.168.10.23:1521:isgastest
+2026-12-14 16:47:26.763 [JavaFX Application Thread] INFO  com.zaxxer.hikari.HikariDataSource - GasAppPool - Starting...
+2026-12-14 16:47:27.138 [JavaFX Application Thread] INFO  com.zaxxer.hikari.pool.HikariPool - GasAppPool - Added connection oracle.jdbc.driver.T4CConnection@12588886
+2026-12-14 16:47:27.139 [JavaFX Application Thread] INFO  com.zaxxer.hikari.HikariDataSource - GasAppPool - Start completed.
+2026-12-14 16:47:27.240 [JavaFX Application Thread] INFO  com.example.isgas.ui.LoginController - Успешный вход пользователя: PLATONRD
+2026-12-14 16:47:27.363 [JavaFX Application Thread] INFO  com.example.isgas.ui.MainController - Health-check: УСПЕШНО
+2026-12-14 16:47:28.455 [JavaFX Application Thread] INFO  com.example.isgas.ui.ConsumerListController - Загружено 1000 потребителей
+2026-12-14 16:49:00.816 [JavaFX Application Thread] INFO  com.example.isgas.db.DataSourceProvider - Initializing HikariCP pool for jdbc:oracle:thin:@192.168.10.23:1521:isgastest
+2026-12-14 16:49:00.822 [JavaFX Application Thread] INFO  com.zaxxer.hikari.HikariDataSource - GasAppPool - Starting...
+2026-12-14 16:49:01.198 [JavaFX Application Thread] INFO  com.zaxxer.hikari.pool.HikariPool - GasAppPool - Added connection oracle.jdbc.driver.T4CConnection@78a5244
+2026-12-14 16:49:01.199 [JavaFX Application Thread] INFO  com.zaxxer.hikari.HikariDataSource - GasAppPool - Start completed.
+2026-12-14 16:49:01.301 [JavaFX Application Thread] INFO  com.example.isgas.ui.LoginController - Успешный вход пользователя: PLATONRD
+2026-12-14 16:49:01.418 [JavaFX Application Thread] INFO  com.example.isgas.ui.MainController - Health-check: УСПЕШНО
+2026-12-14 16:49:02.795 [JavaFX Application Thread] INFO  com.example.isgas.ui.ConsumerListController - Загружено 1000 потребителей
+2026-12-14 16:49:04.560 [JavaFX Application Thread] INFO  com.example.isgas.ui.ConsumerController - Загружено 23 договоров для потребителя 509
+2026-12-14 16:49:12.128 [JavaFX Application Thread] INFO  com.example.isgas.ui.ConsumerController - Загружено 36 договоров для потребителя 480
+2026-12-14 16:49:18.464 [JavaFX Application Thread] INFO  com.example.isgas.ui.ConsumerController - Загружено 19 договоров для потребителя 403
+2026-12-14 16:49:23.544 [JavaFX Application Thread] INFO  com.example.isgas.ui.ConsumerController - Загружено 12 договоров для потребителя 404

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.isgas.ui.MainController" style="-fx-background-color: #f5f6fa;">
+
+   <!-- Верхняя панель -->
+   <top>
+      <HBox alignment="CENTER_LEFT" spacing="10.0" style="-fx-background-color: white; -fx-padding: 15 30 15 30; -fx-border-color: #e0e0e0; -fx-border-width: 0 0 1 0;">
+         <!-- Вместо иконки используем стилизованный текст -->
+         <Label text="🔥" style="-fx-font-size: 20px; -fx-background-color: #e8f0fe; -fx-background-radius: 8; -fx-padding: 5 10;"/>
+         <Label text="ИС &quot;Газ&quot;" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #2b579a;"/>
+         <Label fx:id="userLabel" style="-fx-text-fill: #555;" />
+         <Region HBox.hgrow="ALWAYS" />
+      </HBox>
+   </top>
+
+   <!-- Основное содержимое -->
+   <center>
+      <VBox spacing="20.0">
+         <padding>
+            <Insets top="40.0" right="60.0" bottom="40.0" left="60.0"/>
+         </padding>
+
+         <VBox spacing="5.0">
+            <Label text="Главное меню" style="-fx-font-size: 32px; -fx-font-weight: bold; -fx-text-fill: #222222;"/>
+            <Label text="Выберите необходимый модуль системы для продолжения работы" style="-fx-font-size: 14px; -fx-text-fill: #777777;"/>
+         </VBox>
+
+         <!-- Сетка с карточками -->
+         <GridPane hgap="20.0" vgap="20.0">
+            <columnConstraints>
+               <ColumnConstraints hgrow="ALWAYS" prefWidth="300.0" />
+               <ColumnConstraints hgrow="ALWAYS" prefWidth="300.0" />
+            </columnConstraints>
+            <rowConstraints>
+               <RowConstraints vgrow="ALWAYS" prefHeight="120.0" />
+               <RowConstraints vgrow="ALWAYS" prefHeight="120.0" />
+            </rowConstraints>
+
+            <!-- Карточка 1 -->
+            <HBox onMouseClicked="#gotoConsumer" spacing="20.0" alignment="CENTER_LEFT" styleClass="card" GridPane.columnIndex="0" GridPane.rowIndex="0">
+               <Label text="👥" style="-fx-font-size: 32px; -fx-background-color: #4a90e2; -fx-text-fill: white; -fx-background-radius: 50%; -fx-min-width: 60; -fx-min-height: 60; -fx-alignment: center;"/>
+               <VBox spacing="5.0">
+                  <Label text="Потребители" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+                  <Label text="Управление базой данных..." wrapText="true" style="-fx-font-size: 13px; -fx-text-fill: #666666;"/>
+               </VBox>
+            </HBox>
+
+            <!-- Карточка 2 -->
+            <HBox onMouseClicked="#gotoResid" spacing="20.0" alignment="CENTER_LEFT" styleClass="card" GridPane.columnIndex="1" GridPane.rowIndex="0">
+               <Label text="🏠" style="-fx-font-size: 32px; -fx-background-color: #27ae60; -fx-text-fill: white; -fx-background-radius: 50%; -fx-min-width: 60; -fx-min-height: 60; -fx-alignment: center;"/>
+               <VBox spacing="5.0">
+                  <Label text="Частный сектор" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+                  <Label text="Учет частных домовладений..." wrapText="true" style="-fx-font-size: 13px; -fx-text-fill: #666666;"/>
+               </VBox>
+            </HBox>
+
+            <!-- Карточка 3 -->
+            <HBox onMouseClicked="#gotoMultiflats" spacing="20.0" alignment="CENTER_LEFT" styleClass="card" GridPane.columnIndex="0" GridPane.rowIndex="1">
+               <Label text="🏢" style="-fx-font-size: 32px; -fx-background-color: #8e44ad; -fx-text-fill: white; -fx-background-radius: 50%; -fx-min-width: 60; -fx-min-height: 60; -fx-alignment: center;"/>
+               <VBox spacing="5.0">
+                  <Label text="Многоквартирные дома" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+                  <Label text="Мониторинг жилого фонда..." wrapText="true" style="-fx-font-size: 13px; -fx-text-fill: #666666;"/>
+               </VBox>
+            </HBox>
+
+            <!-- Карточка 4 -->
+            <HBox onMouseClicked="#gotoTO" spacing="20.0" alignment="CENTER_LEFT" styleClass="card" GridPane.columnIndex="1" GridPane.rowIndex="1">
+               <Label text="⚙️" style="-fx-font-size: 32px; -fx-background-color: #e67e22; -fx-text-fill: white; -fx-background-radius: 50%; -fx-min-width: 60; -fx-min-height: 60; -fx-alignment: center;"/>
+               <VBox spacing="5.0">
+                  <Label text="Техническое обслуживание" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+                  <Label text="Графики обходов, акты..." wrapText="true" style="-fx-font-size: 13px; -fx-text-fill: #666666;"/>
+               </VBox>
+            </HBox>
+         </GridPane>
+      </VBox>
+   </center>
+
+        <!-- НОВЫЙ БЛОК: Нижняя панель (Health Check) -->
+<bottom>
+<HBox alignment="CENTER_LEFT" spacing="10.0" style="-fx-padding: 10 30 10 30; -fx-background-color: white; -fx-border-color: #e0e0e0; -fx-border-width: 1 0 0 0;">
+   <Label text="Статус системы:" style="-fx-font-weight: bold; -fx-text-fill: #555;"/>
+
+   <!-- Индикатор (кружок) -->
+   <Label fx:id="healthIndicator" text="●" style="-fx-text-fill: gray; -fx-font-size: 16px;"/>
+
+   <!-- Текст статуса -->
+   <Label fx:id="healthStatusText" text="Проверка подключения..." style="-fx-text-fill: #777;"/>
+
+   <Region HBox.hgrow="ALWAYS" />
+
+   <Button text="Проверить сейчас" onAction="#checkHealth" style="-fx-background-color: #f0f0f0;"/>
+</HBox>
+</bottom>
+</BorderPane>

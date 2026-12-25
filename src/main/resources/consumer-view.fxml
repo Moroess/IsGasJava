@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<TabPane xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.isgas.ui.ConsumerController">
+
+    <!-- Вкладка 1: Основная информация -->
+    <Tab text="Основное" closable="false">
+        <ScrollPane fitToWidth="true">
+            <VBox spacing="10.0">
+                <padding><Insets bottom="10.0" left="10.0" right="10.0" top="10.0" /></padding>
+
+                <!-- Блок: Основная информация -->
+                <GridPane hgap="10.0" vgap="5.0">
+                    <columnConstraints>
+                        <ColumnConstraints minWidth="100" />
+                        <ColumnConstraints minWidth="150" />
+                        <ColumnConstraints minWidth="100" />
+                        <ColumnConstraints minWidth="150" />
+                    </columnConstraints>
+                    <Label text="Код внутренний" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                    <TextField fx:id="edCode" editable="false" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                    <Label text="Код Флагмана" GridPane.columnIndex="2" GridPane.rowIndex="0" />
+                    <TextField fx:id="edCodeFlagman" GridPane.columnIndex="3" GridPane.rowIndex="0" />
+
+                    <Label text="Физическое лицо" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                    <CheckBox fx:id="cbIsFl" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                    <Label text="Наименование организации" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+                    <TextField fx:id="edName" GridPane.columnIndex="1" GridPane.rowIndex="2" GridPane.columnSpan="3" />
+                </GridPane>
+
+                <Separator />
+                <Label text="Реквизиты и контакты" style="-fx-font-weight: bold;" />
+
+                <GridPane hgap="10.0" vgap="5.0">
+                    <columnConstraints>
+                        <ColumnConstraints minWidth="100" />
+                        <ColumnConstraints minWidth="150" />
+                        <ColumnConstraints minWidth="100" />
+                        <ColumnConstraints minWidth="150" />
+                        <ColumnConstraints minWidth="100" />
+                        <ColumnConstraints minWidth="150" />
+                    </columnConstraints>
+
+                    <Label text="ИНН" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                    <TextField fx:id="edInn" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                    <Label text="КПП" GridPane.columnIndex="2" GridPane.rowIndex="0" />
+                    <TextField fx:id="edKpp" GridPane.columnIndex="3" GridPane.rowIndex="0" />
+
+                    <Label text="Телефон" GridPane.columnIndex="4" GridPane.rowIndex="0" />
+                    <TextField fx:id="edPhone" GridPane.columnIndex="5" GridPane.rowIndex="0" />
+
+                    <Label text="Код организации в ГИС ЖКХ" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                    <TextField fx:id="edGuidOrgGis" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                    <Label text="E-mail" GridPane.columnIndex="2" GridPane.rowIndex="1" />
+                    <TextField fx:id="edEmail" GridPane.columnIndex="3" GridPane.rowIndex="1" />
+
+                    <Label text="Факс" GridPane.columnIndex="4" GridPane.rowIndex="1" />
+                    <TextField fx:id="edFax" GridPane.columnIndex="5" GridPane.rowIndex="1" />
+                </GridPane>
+
+                <Separator />
+                <Label text="Адреса" style="-fx-font-weight: bold;" />
+
+                <GridPane hgap="10.0" vgap="5.0">
+                    <columnConstraints>
+                        <ColumnConstraints minWidth="150" />
+                        <ColumnConstraints minWidth="400" hgrow="ALWAYS" />
+                    </columnConstraints>
+
+                    <Label text="Адрес (Юридический)" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                    <TextField fx:id="edAddress" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                    <Label text="Адрес (Фактический)" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                    <TextField fx:id="edAddressF" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                </GridPane>
+
+                <Separator />
+                <Label text="Дополнительно" style="-fx-font-weight: bold;" />
+
+                <GridPane hgap="10.0" vgap="5.0">
+                    <columnConstraints>
+                        <ColumnConstraints minWidth="100" />
+                        <ColumnConstraints minWidth="300" hgrow="ALWAYS" />
+                        <ColumnConstraints minWidth="100" />
+                    </columnConstraints>
+                    <Label text="Примечание" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                    <TextField fx:id="edNote" GridPane.columnIndex="1" GridPane.rowIndex="0" GridPane.columnSpan="2" />
+
+                    <Label text="Адрес доставки" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                    <TextField fx:id="edAddressDelivery" GridPane.columnIndex="1" GridPane.rowIndex="1" GridPane.columnSpan="2" />
+                </GridPane>
+
+                <HBox alignment="CENTER_RIGHT" spacing="10.0">
+                    <padding><Insets top="20.0" /></padding>
+                    <Button text="Сохранить" prefWidth="100" onAction="#saveData" />
+                    <Button text="Закрыть" prefWidth="100" onAction="#handleClose" />
+                </HBox>
+            </VBox>
+        </ScrollPane>
+    </Tab>
+
+    <!-- Вкладка 2: Договоры -->
+    <Tab text="Договоры" closable="false">
+        <VBox spacing="10.0">
+            <padding><Insets top="10.0" right="10.0" bottom="10.0" left="10.0"/></padding>
+
+            <HBox alignment="CENTER_LEFT" spacing="10.0">
+                <Label text="Договоры потребителя" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+                <Region HBox.hgrow="ALWAYS" />
+                <Button text="Печать договора" onAction="#printContract" />
+                <Button text="Обновить" onAction="#loadContracts" />
+            </HBox>
+
+            <TableView fx:id="contractsTable">
+                <columns>
+                    <TableColumn fx:id="colContractNum" text="Номер" prefWidth="100" />
+                    <TableColumn fx:id="colContractType" text="Тип" prefWidth="250" />
+                    <TableColumn fx:id="colSignupDate" text="Дата заключения" prefWidth="120" />
+                    <TableColumn fx:id="colStartDate" text="Начало" prefWidth="100" />
+                    <TableColumn fx:id="colEndDate" text="Окончание" prefWidth="100" />
+                    <TableColumn fx:id="colIsSend" text="Отправлен" prefWidth="90" />
+                    <TableColumn fx:id="colIsSigned" text="Подписан" prefWidth="90" />
+                </columns>
+            </TableView>
+        </VBox>
+    </Tab>
+</TabPane>

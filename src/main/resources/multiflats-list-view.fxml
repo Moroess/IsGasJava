@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.isgas.ui.MultiflatsListController">
+    <top>
+        <HBox spacing="10.0" alignment="CENTER_LEFT">
+            <padding><Insets top="10.0" right="10.0" bottom="10.0" left="10.0"/></padding>
+            <Label text="Список многоквартирных домов" style="-fx-font-size: 18px; -fx-font-weight: bold;" />
+            <Label text="Поиск адресу:" style="-fx-padding: 0 0 0 20;" />
+            <TextField fx:id="searchField" promptText="Введите адрес..." prefWidth="200" />
+            <Region HBox.hgrow="ALWAYS" />
+            <Button text="Добавить" onAction="#addMultiflat" />
+            <Button text="Удалить" onAction="#deleteMultiflat" /> <!-- для потребителей -->
+            <Button text="Обновить" onAction="#loadData" />
+        </HBox>
+    </top>
+
+    <center>
+        <TableView fx:id="multiflatTable">
+            <columns>
+                <TableColumn fx:id="colStreet" text="Улица" prefWidth="250" />
+                <TableColumn fx:id="colHouse" text="Дом" prefWidth="100" />
+                <TableColumn fx:id="colBuilding" text="Корпус/Строение" prefWidth="150" />
+            </columns>
+        </TableView>
+    </center>
+</BorderPane>

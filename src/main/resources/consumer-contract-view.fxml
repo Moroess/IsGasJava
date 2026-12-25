@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.isgas.ui.ConsumerContractController" prefWidth="600" prefHeight="450">
+    <center>
+        <VBox spacing="10.0">
+            <padding><Insets bottom="10.0" left="10.0" right="10.0" top="10.0" /></padding>
+
+            <GridPane hgap="10.0" vgap="10.0">
+                <columnConstraints>
+                    <ColumnConstraints minWidth="140" />
+                    <ColumnConstraints minWidth="300" hgrow="ALWAYS" />
+                </columnConstraints>
+
+                <Label text="Номер договора" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                <TextField fx:id="edContractNum" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                <Label text="Тип договора" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                <ComboBox fx:id="cbContractType" GridPane.columnIndex="1" GridPane.rowIndex="1" maxWidth="Infinity" />
+
+                <Label text="Дата заключения" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+                <DatePicker fx:id="dpSignupDate" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+                <Label text="Начало действия" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+                <DatePicker fx:id="dpStartDate" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+                <Label text="Окончание действия" GridPane.columnIndex="0" GridPane.rowIndex="4" />
+                <DatePicker fx:id="dpEndDate" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+
+                <Label text="Отправлен" GridPane.columnIndex="0" GridPane.rowIndex="5" />
+                <CheckBox fx:id="cbIsSend" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+
+                <Label text="Подписан" GridPane.columnIndex="0" GridPane.rowIndex="6" />
+                <CheckBox fx:id="cbIsSigned" GridPane.columnIndex="1" GridPane.rowIndex="6" />
+            </GridPane>
+        </VBox>
+    </center>
+
+    <bottom>
+        <HBox alignment="CENTER_RIGHT" spacing="10.0">
+            <padding><Insets bottom="10.0" right="10.0" top="10.0" /></padding>
+            <Button text="Сохранить" onAction="#saveContract" prefWidth="100" />
+            <Button text="Отмена" onAction="#handleCancel" prefWidth="100" />
+        </HBox>
+    </bottom>
+</BorderPane>
